@@ -1,0 +1,66 @@
+1:"$Sreact.fragment"
+2:I[55169,["/_next/static/chunks/0cb9327d1caeb65f.js","/_next/static/chunks/133a980807f66185.js","/_next/static/chunks/a69af1ad0ff38942.js","/_next/static/chunks/ce521ac5ca493873.js"],"TOCProvider"]
+3:I[769,["/_next/static/chunks/0cb9327d1caeb65f.js","/_next/static/chunks/133a980807f66185.js","/_next/static/chunks/a69af1ad0ff38942.js","/_next/static/chunks/ce521ac5ca493873.js"],"Sidebar"]
+4:I[47486,["/_next/static/chunks/0cb9327d1caeb65f.js","/_next/static/chunks/133a980807f66185.js","/_next/static/chunks/a69af1ad0ff38942.js","/_next/static/chunks/ce521ac5ca493873.js"],"ClientWrapper"]
+6:I[63894,["/_next/static/chunks/0cb9327d1caeb65f.js","/_next/static/chunks/133a980807f66185.js","/_next/static/chunks/a69af1ad0ff38942.js","/_next/static/chunks/ce521ac5ca493873.js"],"HeadingAnchor"]
+7:I[6314,["/_next/static/chunks/0cb9327d1caeb65f.js","/_next/static/chunks/133a980807f66185.js","/_next/static/chunks/a69af1ad0ff38942.js","/_next/static/chunks/ce521ac5ca493873.js"],"GoogleSlides"]
+12:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/5ec4bc4325d5a05b.js"],"OutletBoundary"]
+13:"$Sreact.suspense"
+5:T5c4,# Project
+
+
+## Presentation
+
+<GoogleSlides url="https://docs.google.com/presentation/d/e/2PACX-1vQaxxThq8l-TGQetmHbS1THWPROTjwXkDsXVpQvO92Ia1066RYGjmRfaOUCQlLxRw/pubembed"/>
+
+
+### Bible Emoji Game
+
+#### Emoji Story Ideas
+
+* 🌊🚶‍♂️🚶‍♀️🐪 🌊  
+  **Story:** God parts the Red Sea for Moses, allowing the escaping Israelites to cross on dry land (*Exodus 14:21*).
+
+* 🐳 🌊 😩 🙏  
+  **Story:** Stuck inside the giant fish for three days, Jonah prays to God, expresses repentance, and promises to obey (*Jonah 2:1–2*).
+
+* 🫙💧🍷🎉  
+  **Story:** At a wedding, Jesus performs his first miracle by turning stone jars of water into wine (*John 2:7–9*).
+
+* 🍞🍞🍞🍞🍞🐟🐟👥👥  
+  **Story:** Jesus miraculously multiplies five loaves of bread and two small fish to feed a crowd of over 5,000 (*John 6:11*).
+  * **A.** Jesus bakes bread and goes fishing
+  * **B.** Jesus fishes for men
+  * **C.** Fish sandwiches are delicious
+  * **D.** Jesus feeds 5000
+
+---
+
+#### Pseudocode
+
+1. Print a greeting to the player.
+2. Display the emoji prompt, instructions, and multiple-choice options.
+3. Collect the player's answer.
+4. Check if the answer is correct (`if` / `else`).
+5. Print "Correct" or "Incorrect".
+
+---
+
+#### Game Challenges
+
+* Allow the player to select game difficulty.
+* Track and maintain the score.
+* Implement a continuous game loop.
+* Provide hints.
+* Combine functions, lists, loops, conditionals, and variables.0:{"buildId":"4V3Y13VOiWWTACGhIP-EA","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"x:mx-auto x:flex x:max-w-(--nextra-content-width)","children":["$","$L2",null,{"value":[{"value":"Presentation","id":"presentation","depth":2},{"value":"Bible Emoji Game","id":"bible-emoji-game","depth":3},{"value":"Emoji Story Ideas","id":"emoji-story-ideas","depth":4},{"value":"Pseudocode","id":"pseudocode","depth":4},{"value":"Game Challenges","id":"game-challenges","depth":4}],"children":[["$","$L3",null,{}],["$","$L4",null,{"metadata":{"title":"Project","filePath":"app/project/page.mdx","timestamp":1795883271000},"sourceCode":"$5","children":[["$","div",null,{"id":"nextra-skip-nav"}],["$","main",null,{"data-pagefind-body":true,"children":[["$","h1",null,{"className":"x:tracking-tight x:text-slate-900 x:dark:text-slate-100 x:font-bold x:mt-2 x:text-4xl","children":["Project","$undefined"]}],"\n",["$","h2",null,{"id":"presentation","className":"x:tracking-tight x:text-slate-900 x:dark:text-slate-100 x:font-semibold x:target:animate-[fade-in_1.5s] x:mt-10 x:border-b x:pb-1 x:text-3xl nextra-border","children":["Presentation",["$","$L6",null,{"id":"presentation"}]]}],"\n",["$","$L7",null,{"url":"https://docs.google.com/presentation/d/e/2PACX-1vQaxxThq8l-TGQetmHbS1THWPROTjwXkDsXVpQvO92Ia1066RYGjmRfaOUCQlLxRw/pubembed"}],"\n",["$","h3",null,{"id":"bible-emoji-game","className":"x:tracking-tight x:text-slate-900 x:dark:text-slate-100 x:font-semibold x:target:animate-[fade-in_1.5s] x:mt-8 x:text-2xl","children":["Bible Emoji Game",["$","$L6",null,{"id":"bible-emoji-game"}]]}],"\n",["$","h4",null,{"id":"emoji-story-ideas","className":"x:tracking-tight x:text-slate-900 x:dark:text-slate-100 x:font-semibold x:target:animate-[fade-in_1.5s] x:mt-8 x:text-xl","children":["Emoji Story Ideas",["$","$L6",null,{"id":"emoji-story-ideas"}]]}],"\n",["$","ul",null,{"className":"x:[:is(ol,ul)_&]:my-[.75em] x:not-first:mt-[1.25em] x:list-disc x:ms-[1.5em]","children":["\n",["$","li",null,{"className":"x:my-[.5em]","children":["\n",["$","p",null,{"className":"x:not-first:mt-[1.25em] x:leading-7","children":["🌊🚶‍♂️🚶‍♀️🐪 🌊",["$","br",null,{}],"\n",["$","strong",null,{"children":"Story:"}]," God parts the Red Sea for Moses, allowing the escaping Israelites to cross on dry land (",["$","em",null,{"children":"Exodus 14:21"}],")."]}],"\n"]}],"\n",["$","li",null,{"className":"x:my-[.5em]","children":["\n","$L8","\n"]}],"\n","$L9","\n","$La","\n"]}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10"]}]]}]]}]}],null,"$L11"]}],"loading":null,"isPartial":false}
+8:["$","p",null,{"className":"x:not-first:mt-[1.25em] x:leading-7","children":["🐳 🌊 😩 🙏",["$","br",null,{}],"\n",["$","strong",null,{"children":"Story:"}]," Stuck inside the giant fish for three days, Jonah prays to God, expresses repentance, and promises to obey (",["$","em",null,{"children":"Jonah 2:1–2"}],")."]}]
+9:["$","li",null,{"className":"x:my-[.5em]","children":["\n",["$","p",null,{"className":"x:not-first:mt-[1.25em] x:leading-7","children":["🫙💧🍷🎉",["$","br",null,{}],"\n",["$","strong",null,{"children":"Story:"}]," At a wedding, Jesus performs his first miracle by turning stone jars of water into wine (",["$","em",null,{"children":"John 2:7–9"}],")."]}],"\n"]}]
+a:["$","li",null,{"className":"x:my-[.5em]","children":["\n",["$","p",null,{"className":"x:not-first:mt-[1.25em] x:leading-7","children":["🍞🍞🍞🍞🍞🐟🐟👥👥",["$","br",null,{}],"\n",["$","strong",null,{"children":"Story:"}]," Jesus miraculously multiplies five loaves of bread and two small fish to feed a crowd of over 5,000 (",["$","em",null,{"children":"John 6:11"}],")."]}],"\n",["$","ul",null,{"className":"x:[:is(ol,ul)_&]:my-[.75em] x:not-first:mt-[1.25em] x:list-disc x:ms-[1.5em]","children":["\n",["$","li",null,{"className":"x:my-[.5em]","children":[["$","strong",null,{"children":"A."}]," Jesus bakes bread and goes fishing"]}],"\n",["$","li",null,{"className":"x:my-[.5em]","children":[["$","strong",null,{"children":"B."}]," Jesus fishes for men"]}],"\n",["$","li",null,{"className":"x:my-[.5em]","children":[["$","strong",null,{"children":"C."}]," Fish sandwiches are delicious"]}],"\n",["$","li",null,{"className":"x:my-[.5em]","children":[["$","strong",null,{"children":"D."}]," Jesus feeds 5000"]}],"\n"]}],"\n"]}]
+b:["$","hr",null,{"className":"x:my-[2em] nextra-border"}]
+c:["$","h4",null,{"id":"pseudocode","className":"x:tracking-tight x:text-slate-900 x:dark:text-slate-100 x:font-semibold x:target:animate-[fade-in_1.5s] x:mt-8 x:text-xl","children":["Pseudocode",["$","$L6",null,{"id":"pseudocode"}]]}]
+d:["$","ol",null,{"className":"x:[:is(ol,ul)_&]:my-[.75em] x:not-first:mt-[1.25em] x:list-decimal x:ms-6","children":["\n",["$","li",null,{"className":"x:my-[.5em]","children":"Print a greeting to the player."}],"\n",["$","li",null,{"className":"x:my-[.5em]","children":"Display the emoji prompt, instructions, and multiple-choice options."}],"\n",["$","li",null,{"className":"x:my-[.5em]","children":"Collect the player’s answer."}],"\n",["$","li",null,{"className":"x:my-[.5em]","children":["Check if the answer is correct (",["$","code",null,{"className":"nextra-code","dir":"ltr","children":"if"}]," / ",["$","code",null,{"className":"nextra-code","dir":"ltr","children":"else"}],")."]}],"\n",["$","li",null,{"className":"x:my-[.5em]","children":"Print “Correct” or “Incorrect”."}],"\n"]}]
+e:["$","hr",null,{"className":"x:my-[2em] nextra-border"}]
+f:["$","h4",null,{"id":"game-challenges","className":"x:tracking-tight x:text-slate-900 x:dark:text-slate-100 x:font-semibold x:target:animate-[fade-in_1.5s] x:mt-8 x:text-xl","children":["Game Challenges",["$","$L6",null,{"id":"game-challenges"}]]}]
+10:["$","ul",null,{"className":"x:[:is(ol,ul)_&]:my-[.75em] x:not-first:mt-[1.25em] x:list-disc x:ms-[1.5em]","children":["\n",["$","li",null,{"className":"x:my-[.5em]","children":"Allow the player to select game difficulty."}],"\n",["$","li",null,{"className":"x:my-[.5em]","children":"Track and maintain the score."}],"\n",["$","li",null,{"className":"x:my-[.5em]","children":"Implement a continuous game loop."}],"\n",["$","li",null,{"className":"x:my-[.5em]","children":"Provide hints."}],"\n",["$","li",null,{"className":"x:my-[.5em]","children":"Combine functions, lists, loops, conditionals, and variables."}],"\n"]}]
+11:["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]
+14:null
