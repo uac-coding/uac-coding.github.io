@@ -11,6 +11,7 @@ export default {
   "week-5": "Week 5",
   "week-6": "Week 6",
   "week-7": "Week 7",
+  "project": "Project",
   "advent": {
     display: "hidden"
   }
