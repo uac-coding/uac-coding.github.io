@@ -203,6 +203,8 @@ const styles = {
     color: '#2c3e50',
   },
   actionButton: {
+    display: 'block',
+    margin: 'auto',
     padding: '8px 14px',
     borderRadius: '12px',
     border: 'none',
