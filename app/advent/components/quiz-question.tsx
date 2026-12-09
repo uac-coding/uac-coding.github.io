@@ -10,18 +10,18 @@ interface QuizQuestionItem {
 
 const CHRISTMAS_QUESTIONS: QuizQuestionItem[] = [
   {
-    question: 'Which country started the tradition of decorating a Christmas tree?',
-    options: ['Germany', 'Canada', 'Norway', 'Ireland'],
+    question: 'In which town was Jesus born according to the Gospels?',
+    options: ['Bethlehem', 'Nazareth', 'Jerusalem', 'Jericho'],
     correctIndex: 0,
   },
   {
-    question: 'In "A Christmas Carol," who is Ebenezer Scrooge\'s former business partner?',
-    options: ['Bob Cratchit', 'Jacob Marley', 'Tiny Tim', 'Fred Holywell'],
+    question: 'Which angel appeared to Mary to tell her she would give birth to Jesus?',
+    options: ['Michael', 'Gabriel', 'Raphael', 'Uriel'],
     correctIndex: 1,
   },
   {
-    question: 'Which reindeer is famous for having a glowing red nose?',
-    options: ['Comet', 'Dasher', 'Rudolph', 'Vixen'],
+    question: 'Which of the following was NOT one of the gifts brought by the Wise Men?',
+    options: ['Gold', 'Frankincense', 'Silver', 'Myrrh'],
     correctIndex: 2,
   },
 ];
