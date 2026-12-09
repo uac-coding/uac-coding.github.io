@@ -1,20 +1,36 @@
 'use client';
 
+import { Suspense } from 'react';
+import { useSearchParams } from 'next/navigation';
 import Countdown, { isPastTargetDate } from './components/countdown';
 import QuizQuestion from './components/quiz-question';
 
-// Set to true to test the post-December 23, 2026 state; set to false for production
-const FORCE_PAST_DATE = false;
+function QuizContent() {
+  const searchParams = useSearchParams();
+  const isPreview = searchParams.get('preview') === 'true';
+  const isAvailable = isPastTargetDate(isPreview);
 
-export default function Page({
-  params,
-  searchParams,
-}: {
-  params: Promise<{ slug: string }>;
-  searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
-}) {
-  const isAvailable = isPastTargetDate(FORCE_PAST_DATE);
+  return (
+    <div className="advent-card">
+      <h1 className="festive-title title-text" style={styles.title}>
+        {isAvailable ? 'Christmas Quiz' : 'Coming Soon'}{' '}
+        <span style={styles.treeIcon}>🎄</span>
+      </h1>
 
+      {!isAvailable && (
+        <p style={styles.subtitle}>
+          🛠️ Still debugging, check back on December 23rd!
+        </p>
+      )}
+
+      <Countdown forcePastDate={isPreview} />
+
+      {isAvailable && <QuizQuestion />}
+    </div>
+  );
+}
+
+export default function Page() {
   return (
     <>
       <style jsx global>{`
@@ -76,22 +92,9 @@ export default function Page({
       `}</style>
 
       <main className="cozy-body" style={styles.container}>
-        <div className="advent-card">
-          <h1 className="festive-title title-text" style={styles.title}>
-            {isAvailable ? 'Christmas Quiz' : 'Coming Soon'}{' '}
-            <span style={styles.treeIcon}>🎄</span>
-          </h1>
-
-          {!isAvailable &&
-            <p style={styles.subtitle}>
-              🛠️ Still debugging, check back on December 23rd!
-            </p>
-          }
-
-          <Countdown forcePastDate={FORCE_PAST_DATE} />
-
-          {isAvailable && <QuizQuestion />}
-        </div>
+        <Suspense fallback={null}>
+          <QuizContent />
+        </Suspense>
       </main>
     </>
   );
